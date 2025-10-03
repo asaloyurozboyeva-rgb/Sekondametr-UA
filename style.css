@@ -1,0 +1,27 @@
+body{
+    text-align: center;
+}
+#start{
+ background-color: greenyellow;
+ color: white;
+ border-radius: 10px;
+ font-size: 25px;
+}
+#pause{
+    background-color: yellow;
+    color: white;
+    border-radius: 10px;
+ font-size: 25px;
+
+   }
+#reset{
+    background-color: red;
+    color: white;
+    border-radius: 10px;
+ font-size: 25px;
+
+   }
+#text{
+ font-size: 30px;
+
+}
